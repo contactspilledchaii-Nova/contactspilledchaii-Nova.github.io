@@ -1,0 +1,2 @@
+ownerdomain=contactspilledchaii-nova.github.io
+google.com, pub-8390344006739565, DIRECT, f08c47fec0942fa0
